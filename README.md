@@ -6,6 +6,6 @@ Serve locally: `python3 -m http.server 8768`. No dependencies, build step, JavaS
 
 GitHub Pages publishes the main branch root. Korean: `/`; English: `/en/`. Each language has `privacy/` and `support/` pages.
 
-Existing app icon and industrial hilt artwork are used with the project owner’s authorization. Website assets are not licensed for reuse. App development credits: Bongkwon Choi (BK), with original prototype contributions by junghanKang (Karl).
+Existing app icon and industrial hilt artwork are used with the project owner’s authorization. Website assets are not licensed for reuse. App credits: Bongkwon Choi, Junghan Kang.
 
 Release status deliberately says Coming soon. Replace it with a verified App Store URL when the app is public. Keep both language policies aligned with actual app behavior.
