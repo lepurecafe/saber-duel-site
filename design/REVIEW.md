@@ -18,7 +18,7 @@ References: existing AirGiggle and Julsai public app/support/privacy structures.
 - Privacy audit delegated to a read-only reviewer, then checked and integrated by the main agent. No source code or distribution files were copied into this public repository.
 
 ## Maintenance
-Replace Coming soon with a verified App Store destination after release. Update both languages whenever app behavior changes. Privacy wording describes the current app, not a certification of legal compliance.
+The homepages present Saber Duel as released in both languages. Add the verified App Store destination when it is available. Update both languages whenever app behavior changes. Privacy wording describes the current app, not a certification of legal compliance.
 
 ## Nearby image correction
 Restored the two-player photograph in both language homepages. Desktop places copy beside the image; mobile stacks the complete image below the copy. Original app assets remain unchanged.

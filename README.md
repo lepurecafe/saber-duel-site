@@ -8,4 +8,4 @@ GitHub Pages publishes the main branch root. Korean: `/`; English: `/en/`. Each 
 
 Existing app icon and industrial hilt artwork are used with the project owner’s authorization. Website assets are not licensed for reuse. App credits: Bongkwon Choi, Junghan Kang.
 
-Release status deliberately says Coming soon. Replace it with a verified App Store URL when the app is public. Keep both language policies aligned with actual app behavior.
+The public site presents Saber Duel as released and available on the App Store in both language homepages. Add the verified App Store destination when it is available; keep both language pages aligned with actual app behavior.
