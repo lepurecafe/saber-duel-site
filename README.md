@@ -15,3 +15,9 @@ The public site presents Saber Duel as released and available on the App Store i
 Both homepages include the approved 33-second English launch/tutorial film (`assets/video/saber-duel-intro.mp4`) with native video controls, a poster and an optional English WebVTT caption track. Playback starts only on request; `preload="none"` avoids loading the movie before play. No external embed or analytics is added. The film and adjacent copy identify the virtual blade effects as illustration.
 
 This website movie is separate from the real-screen App Store App Preview. Source: Spatial Lab 004c `saber-duel-film-v11`; source MP4 SHA-256 `07994f610cacbf4b4406ddc8f8935e69d9dfd5950b2c749ac264fc3d22eca14a`.
+
+## Temporary QR display — 2026-12-03
+
+Both homepages show the owner's supplied QR under the hero's primary action. It encodes `https://lepurecafe.github.io/saber-duel-site/` (the Korean introduction), not the App Store. Each page includes a native image-download link. The original image is preserved as `assets/site-qr.png`; the white surround provides scanning space without altering the QR.
+
+To remove the temporary display, remove each `aside.share-qr` and its temporary comment from the two homepages, the `Temporary QR sharing block` CSS, and the PNG. No JavaScript, auto-expiry, external QR service, or tracking is used.
